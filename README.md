@@ -29,8 +29,8 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/cucumber/cucumber-plain.svg" title="cucumber" alt="cucumber" width="40" height="40"/>
 </div>
 
----
+<!-- ---
 
 <div align = "left">
   <img height = "200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jmauriciofilho&show_icons=true&theme=bear&count_private=true&layout=compact"/>
-</div>
+</div> -->
