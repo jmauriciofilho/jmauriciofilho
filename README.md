@@ -16,8 +16,6 @@ Hoje trabalho com análise de APIs, migrações e suporte técnico.
 
 | Projeto | O que é | Tecnologia |
 | --- | --- | --- |
-| [design-patterns](https://github.com/jmauriciofilho/design-patterns) | Padrões de projeto: o mesmo exemplo sem e com o padrão | Python |
-| [code-connect-curso](https://github.com/jmauriciofilho/code-connect-curso) | Projeto de um curso da Alura sobre IA no desenvolvimento | TypeScript |
 | [dotfiles](https://github.com/jmauriciofilho/dotfiles) | Configuração do meu ambiente Arch Linux e CachyOS | Hyprland, Waybar |
 
 ## Tecnologias
